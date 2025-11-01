@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="LoginPage.css">
+    <link rel="icon" href="l.png" type="home page logo" sizes="16x16">
+</head>
+<body>
+    <div class="main-loginPage">
+        <form  id="registrationForm" onsubmit="return validateForm()">
+        <div class="Login-Page">
+            <div class="loginpage-closer"><a href="Homepage.html"><img src="loginpage-closer.png" alt="Loginpage-closer" width="30px"></a>
+            </div>
+
+            <div class="loginPage-logo">
+                <img src="Login-logo.png" alt="Login-logo" width="70px" height="70px">
+                
+            </div>
+           
+            <div class="Login-Heading">
+                Log In
+            </div>
+            <div class="login-page-input">
+                <label> Username</label>
+                <input type="text" id="username" placeholder=" Username" required="">
+                <label> Password</label>
+                <input type="password" id="password" placeholder=" Password"required="">
+            </div>
+            
+            <div class="loginpage-RememberMe">
+                <input type="checkbox">&ensp;Remember me&emsp;&emsp;<b id="Forgot-Password"><a href="#">Forgot Password</a></b>
+            </div>
+            <div class="Loginpage-login">Login</div>
+            <div class="loginpage-sign">
+                Don't have an account?
+                &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+                <a href="Form.html"><b class="signup" onclick="">Sign up</b></a>
+            </div>
+        </div>
+    </form>
+    </div>
+    <script src="LoginPage.js">
+        
+    </script>
+</body>
+</html>

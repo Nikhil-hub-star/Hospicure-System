@@ -1,0 +1,97 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main-loginPage{
+    /* background-color: rgba(127, 244, 128, 0.8); */
+    background-color:#89c2d9;
+   padding: 10px;
+  font-family:monospace;
+}
+.Login-Page{
+    width: 450px;
+    height: 600px;
+    margin-left: 32%;
+    margin-top: 3%;
+    border: 2px solid black;
+    border-radius: 30px;
+    background-color: white;   
+    padding: 2px;
+    /* background-color: #38a3a5; */
+}
+.loginpage-closer{
+    margin-left: 400px;
+    margin-top: 20px;
+    opacity: 0.1;
+}
+.loginpage-closer:hover{
+    opacity: 0.9;
+}
+.loginPage-logo{
+    width: 100px;
+    height: auto;
+    background-color: white; 
+    margin-left: auto;
+    margin-right: auto;  
+    margin-top: 10px;
+    padding-left: 30px;
+   
+}
+.Login-Heading{
+    text-align: center;
+    font-size: 50px;
+    font-weight:bold ;
+}
+.login-page-input{
+    width: 100%;
+    height: auto;
+    /* border: 2px solid black;
+    border-radius: 30px; */
+    margin-left: auto;
+    margin-right: auto;
+   padding-top: 30px;
+    padding-left: 50px;
+    font-size: 25px;
+    
+}
+input[type=text], input[type=password] {
+    width: 70%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    border-color:#4ec2f4;
+  }
+  .loginpage-RememberMe{
+    margin-left: 70px;
+    margin-top: 20px;
+    font-size: 20px;
+    margin-bottom: 25px;
+  }
+  #Forgot-Password{
+    color: red;
+  }
+  .Loginpage-login{
+    width: 70%;
+    padding: 12px 20px;
+    /* margin: 8px 0; */
+    margin: 15px 50px;
+   border: 2px solid black;
+   border-radius: 20px;
+   text-align: center;
+   /* background-color:rgb(44, 201, 185) ; */
+   background-color: #4ec2f4;
+   border-style: none;
+  }
+  .Loginpage-login:hover{
+    /* background-color:rgb(201, 230, 250) ; */
+    background-color: #80ed99;
+  }
+  .loginpage-sign{
+    padding-top: 30px;
+    margin-left: 70px;
+  }
+  .signup{
+    text-decoration: none;
+  }
+  

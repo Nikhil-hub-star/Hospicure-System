@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>District Filter</title>
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+  <div class="container">
+    <h1>District Filter</h1>
+    <!-- Dropdown for district selection -->
+    <label for="districtFilter">Select a District:</label>
+    <select id="districtFilter" onchange="filterDistrict()">
+      <option value="all">All Districts</option>
+      <option value="Darjeeling">Darjeeling</option>
+      <option value="Jalpaiguri">Jalpaiguri</option>
+      <option value="Cooch Behar">Cooch Behar</option>
+      <option value="Malda">Malda</option>
+      <option value="Murshidabad">Murshidabad</option>
+      <option value="Hooghly">Hooghly</option>
+      <option value="Howrah">Howrah</option>
+      <option value="Kolkata">Kolkata</option>
+      <option value="South 24 Parganas">South 24 Parganas</option>
+      <option value="Purbo Medinipur">Purbo Medinipur</option>
+    </select>
+    
+    <!-- Display filtered districts -->
+    <ul id="districtList">
+      <li data-district="Darjeeling">Darjeeling</li>
+      <li data-district="Jalpaiguri">Jalpaiguri</li>
+      <li data-district="Cooch Behar">Cooch Behar</li>
+      <li data-district="Malda">Malda</li>
+      <li data-district="Murshidabad">Murshidabad</li>
+      <li data-district="Hooghly">Hooghly</li>
+      <li data-district="Howrah">Howrah</li>
+      <li data-district="Kolkata">Kolkata</li>
+      <li data-district="South 24 Parganas">South 24 Parganas</li>
+      <li data-district="Purbo Medinipur">Purbo Medinipur</li>
+    </ul>
+  </div>
+
+  <script src="test.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Homepage</title>
+    <link rel="stylesheet" href="Homepage.css">
+    <link rel="icon" href="l.png" type="home page logo" sizes="16x16">
+</head>
+
+<body>
+   
+
+
+
+    <div class="main-home-page">
+        <div class="nav-bar">
+            <div class="nav-logo">
+                <a href="LoginPage.html" target="_blank"><img src="home page logo.png" class="logo-image"></a>
+            </div>
+            <div class="nav-search-containter">
+                <a href="Dr.Page.html" target="_blank">
+                    <input type="text" id="myInput" placeholder="Searching....." title="Type in a name">
+                </a>
+            </div>
+            <div class="nav-login_signup-page">
+                <div><a href="LoginPage.html" target="_blank"><button class="nav-login">Login </button></a></div>
+
+                <div ><button class="nav-login">
+                    <div id="google_translate_element" style="background: transparent;">Translate</div>
+                    <!-- Google Translate Script -->
+                    <script type="text/javascript">
+                        function googleTranslateElementInit() {
+                            new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
+                        }
+                    </script>
+                    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+                    </button></div>
+
+                
+
+
+            </div>
+        </div>
+
+        <div class="main-body">
+          
+
+            <div class="slider-hospital-picture">
+                <div class="slideshow-container">
+                    
+
+                    <div class="mySlides fade">
+                        <img src="AMRI Hospital.jpg" style="width:100%">
+                    </div>
+
+                    <div class="mySlides fade">
+                        <img src="Apollo Gleneagles Hospital.jpg" style="width:100%">
+                    </div>
+
+                    <div class="mySlides fade">
+                        <img src="B.P Poddar Hospital.jpg" style="width:100%">
+                    </div>
+
+                    <div class="mySlides fade">
+                        <img src="BM Birla Heart Research Centre.jpg" style="width:100%">
+                    </div>
+
+                    <div class="mySlides fade">
+                        <img src="Calcutta Medical Research Institute.jpg" style="width:100%">
+                    </div>
+
+
+
+
+
+                </div>
+                <br>
+
+                <div style="text-align:center ">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+            <div class="Filtering-box">
+                <div class="Name-filter-head">Disease & District</div>
+                <div class="district-block">
+                    <div class="Select_list"> Select District</div>
+                    <div class="District-filter">
+                        <form>
+
+                            <select id="districtFilter" onchange="filterDistrict()">
+                                <option value="all">All Districts</option>
+                                <option value="Darjeeling">Darjeeling</option>
+                                <option value="Jalpaiguri">Jalpaiguri</option>
+                                <option value="Cooch Behar">Cooch Behar</option>
+                                <option value="Malda">Malda</option>
+                                <option value="Murshidabad">Murshidabad</option>
+                                <option value="Hooghly">Hooghly</option>
+                                <option value="Howrah">Howrah</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="South 24 Parganas">South 24 Parganas</option>
+                                <option value="Purbo Medinipur">Purbo Medinipur</option>
+                            </select>
+
+                        </form>
+                    </div>
+
+                </div>
+
+                <div class="disease-block">
+                    <div class="Select_list"> Select Disease</div>
+                    <div class="Disease-filter">
+
+                        <select id="diseaseFilter" onchange="filterDisease()">
+                            <option value="all">All Diseases</option>
+                            <option value="Malaria">Malaria</option>
+                            <option value="Tuberculosis">Tuberculosis</option>
+                            <option value="Typhoid">Typhoid</option>
+                            <option value="HIV AIDS">HIV AIDS</option>
+                            <option value="Dengue">Dengue</option>
+                            <option value="Chickenpox">Chickenpox</option>
+                            <option value="Pneumonia">Pneumonia</option>
+                            <option value="Breast Cancer">Breast Cancer</option>
+                            <option value="Lung Cancer">Lung Cancer</option>
+                            <option value="Heart Disease">Heart Disease</option>
+                            <option value="Stroke">Stroke</option>
+                            <option value="Asthma">Asthma</option>
+                            <option value="Polycystic Kidney Disease">Polycystic Kidney Disease</option>
+                            <option value="Diabetes">Diabetes</option>
+                            <option value="Alzheimer’s Disease">Alzheimer’s Disease</option>
+                        </select>
+
+
+                    </div>
+
+                </div>
+                <div class="submit-block">
+                <button class="Submit-filter-work"><a href="Dr.Page.html">Submit</a> </button>
+            </div>
+            </div>
+
+            
+        </div>
+    </div>
+    
+
+</body>
+<script src="homepage.js"></script>
+
+</html>

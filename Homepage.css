@@ -1,0 +1,205 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    background: #caf0f8; 
+}
+.nav-bar{
+    width: 100%;
+    height: 80px;
+    /* border: 2px solid black; */
+    position: sticky;
+    background-color:#a2d2ff
+    
+}
+.nav-logo{
+    background: auto;
+}
+.logo-image{
+    width: 80px;
+    height: 80%;
+    margin-left:10px ;
+    float: left;
+    border: 2px solid black;
+    border-radius: 50%;
+   
+    
+}
+.logo-image:hover{
+  
+}
+.nav-search-bar{
+float: inline-start;
+float: left;
+}
+/* #myInput{
+  float: left;
+  width: 25%;
+  height: 10%;
+  margin:30px;
+} */
+
+
+#myInput {
+  box-sizing: border-box;
+  background-image: url('searchicon.png') ;
+  background-position: 10px 12px;
+  background-size: 20px 20px;
+  background-repeat: no-repeat;
+  background-color: white;
+  width: 40%;
+  font-size: 16px;
+  padding: 12px 20px 12px 40px;
+  border: 1px solid #83b4fe;
+  border-radius: 30px;
+  margin-top: 20px;
+  margin-left:30px ;
+  float: left;
+}
+#myInput:hover{
+  border-color: blue;
+  border-width: 2px;
+}
+
+.nav-login_signup-page{
+  border: 1px solid #83b4fe;
+font-size: 20px;
+}
+.nav-login{
+  float: right;
+  padding: 10px 10px;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 25px;
+  margin-top: 18px;
+  margin-left: 0px;
+  background-color: white;
+  border-radius: 30px;
+}
+.nav-login:hover{
+background-color: #bde0fe;
+
+}
+/* .nav-signup{
+  float: left;
+  padding: 10px 10px;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 0px;
+  margin-top: 18px;
+  background-color: white;
+  border-radius: 30px;
+}
+.nav-signup:hover{
+  background-color: #bde0fe;
+  
+  } */
+.main-body{
+  width: 100%;
+}
+
+.top-marquee{
+  background-color: #ffffff;
+}
+
+.slider-hospital-picture{
+  width: 100%;
+  height: 100%;
+  background-color:#fcf6bd ;
+}
+
+* {box-sizing: border-box;}
+body {font-family: Verdana, sans-serif;}
+.mySlides {display: none;}
+img {vertical-align: middle;}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+}
+
+
+.Filtering-box{
+  width: 50%;
+  margin-left: 15%;
+  /* border: 2px solid black; */
+
+  
+}
+.Name-filter-head{
+  border: 2px solid black;
+  padding: 10px 10px 10px 10px ;
+  text-align: center;
+  font-weight: bold;
+  font-size: 110%;
+  
+}
+
+.District-filter{
+  width: 80%;
+  height: 20%;
+  
+}
+
+.Disease-filter{
+  width: 80%;
+  height: 10px;
+  
+}
+.Submit-filter-work{
+  align-items: center;
+  padding: 1% 2% 1% 2% ;
+  border-radius: 0%;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 30px;
+ margin-left: 50%;
+ margin-top: -80%;
+  
+  
+}
+.Select_list{
+  font-size: 120%;
+ 
+
+  
+}
+
+#districtFilter{
+ width: 60%;
+}
+#diseaseFilter{
+  width: 60%;
+}
