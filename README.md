@@ -28,7 +28,7 @@ To make healthcare information and services more accessible through a simple and
 **Nikhil Sharma**
 
 - GitHub: https://github.com/Nikhil-hub-star
-- LinkedIn: https://linkedin.com/in/nikhil-sharma
+- LinkedIn:https://www.linkedin.com/in/nikhil-sharma-1b232b336/
 - Email: nikhilsharma3612@gmail.com
 
 ---
